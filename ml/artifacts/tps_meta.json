@@ -1,0 +1,7 @@
+{
+  "cv_r2_mean": -1.5440903652581641,
+  "n_rows": 9,
+  "used_groupkfold": true,
+  "model_type": "Ridge",
+  "timestamp": "2025-09-02T15:17:19"
+}

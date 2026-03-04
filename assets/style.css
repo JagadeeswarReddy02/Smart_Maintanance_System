@@ -1,0 +1,63 @@
+/* Global styling */
+body {
+    font-family: "Segoe UI", Roboto, sans-serif;
+    background-color: #f0f2f5;
+    margin: 0;
+    padding: 0;
+}
+
+/* Title styling */
+h2 {
+    text-align: center;
+    padding: 20px;
+    font-size: 32px;
+    color: #2c3e50;
+    font-weight: bold;
+}
+
+/* Tab styling */
+.tab {
+    font-size: 18px;
+    padding: 12px;
+}
+
+.tab-selected {
+    background-color: #e3f2fd;
+    font-weight: bold;
+    border-top: 2px solid #007bff;
+}
+
+/* Buttons shared styles */
+button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 18px;
+    margin: 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+/* Button container */
+.center-btns {
+    text-align: center;
+    margin-top: 20px;
+}
+
+/* Output box */
+.output-box {
+    background-color: #fffbe6;
+    border: 1px solid #ffe58f;
+    padding: 15px;
+    margin: 20px;
+    border-radius: 8px;
+    white-space: pre-line;
+    font-family: monospace;
+    font-size: 14px;
+    color: #333;
+}

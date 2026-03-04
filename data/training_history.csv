@@ -1,0 +1,12 @@
+job_id,job_required_skill,job_location,job_complexity,job_created_ts,technician_name,tech_skills,tech_location,tech_experience,distance_km,time_to_complete_min,first_time_fix,satisfaction,rework_needed
+1,Python,Dublin,3,2025-08-18T20:50:46,Sandeep,Python,Cork,5,,,,,
+2,Python,Galway,3,2025-08-18T20:50:46,Vineeth,Python|Java,Athlone,6,,,,,
+1,Python,Dublin,3,2025-08-19T00:29:53,Sandeep,Python,Cork,5,258.5,30,1,,0
+2,Python,Galway,3,2025-08-19T00:30:19,Vineeth,Python|Java,Athlone,6,84.97,10,0,1,1
+3,Java,Galway,3,2025-08-19T00:30:38,Rahul,Java,Wexford,5,343.84,25,1,4,0
+4,C++,Cork,5,2025-08-19T00:30:58,Phani,C++,Cork,5,0.0,5,1,5,0
+5,C,Athlone,1,2025-08-19T00:31:15,Jagadeesh,Python,Dublin,3,124.55,30,0,2,1
+3,Java,Galway,3,2025-08-19T01:04:43,Sree Nikhil,Java,Galway,9,0.0,10,1,5,0
+2,Python,Galway,3,2025-08-25T19:21:52,Jagadeesh,Python,Dublin,3,207.5,5,1,5,0
+4,C++,Cork,5,2025-08-25T19:26:23,Phani,C++,Cork,5,0.0,10,0,2,1
+1,Python,Dublin,3,2025-09-02T15:16:55,Jagadeesh,Python,Dublin,3,0.0,20,1,3,0

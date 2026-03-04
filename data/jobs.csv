@@ -1,0 +1,9 @@
+job_id,required_skill,location,complexity
+1,Python,Dublin,3
+2,Python,Galway,3
+3,Java,Galway,3
+4,C++,Cork,5
+5,C,Athlone,1
+6,Java,Galway,5
+7,Java,Limerick,5
+8,Java,Dublin,4
